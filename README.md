@@ -2,6 +2,11 @@
 
 An end-to-end **Data Science & Business Intelligence** platform that predicts customer churn, explains per-customer risk drivers with SHAP, optimizes retention targeting thresholds using LTV-vs-offer economics, and surfaces cohort analytics via SQLite Star Schema, FastAPI, and an interactive Plotly/Streamlit dashboard.
 
+## Live Demo
+
+- **Interactive Dashboard (Streamlit):** https://telco-churn-retention-analysis.streamlit.app/
+- **REST API & Swagger Docs (FastAPI):** https://telco-churn-retention-intelligence.onrender.com/docs
+
 ---
 
 ## Architecture
