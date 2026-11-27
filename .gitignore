@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.env
+.venv
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+slides/*.png
+notebooks/build_notebooks*.py

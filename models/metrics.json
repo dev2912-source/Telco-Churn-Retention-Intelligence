@@ -1,0 +1,484 @@
+{
+  "trained_at_utc": "2026-11-27T05:38:35.478553+00:00",
+  "best_model": "LogisticRegression",
+  "dataset_rows": 7043,
+  "churn_rate": 0.2654,
+  "best_metrics": {
+    "cv_roc_auc_mean": 0.8486,
+    "cv_roc_auc_std": 0.0129,
+    "test_roc_auc": 0.8462,
+    "test_pr_auc": 0.6607,
+    "test_f1": 0.6181,
+    "test_precision": 0.5017,
+    "test_recall": 0.8048,
+    "test_brier": 0.1642
+  },
+  "model_comparison": {
+    "LogisticRegression": {
+      "cv_roc_auc_mean": 0.8486,
+      "cv_roc_auc_std": 0.0129,
+      "test_roc_auc": 0.8462,
+      "test_pr_auc": 0.6607,
+      "test_f1": 0.6181,
+      "test_precision": 0.5017,
+      "test_recall": 0.8048,
+      "test_brier": 0.1642
+    },
+    "RandomForest": {
+      "cv_roc_auc_mean": 0.8453,
+      "cv_roc_auc_std": 0.01,
+      "test_roc_auc": 0.8411,
+      "test_pr_auc": 0.647,
+      "test_f1": 0.6263,
+      "test_precision": 0.5546,
+      "test_recall": 0.7193,
+      "test_brier": 0.1528
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.8467,
+      "cv_roc_auc_std": 0.0112,
+      "test_roc_auc": 0.8408,
+      "test_pr_auc": 0.6485,
+      "test_f1": 0.6005,
+      "test_precision": 0.5728,
+      "test_recall": 0.631,
+      "test_brier": 0.1434
+    }
+  },
+  "optimal_threshold": {
+    "threshold": 0.3,
+    "net_profit": 28700.0,
+    "targeted_customers": 784,
+    "true_positives": 345,
+    "false_positives": 439
+  },
+  "profit_curve": [
+    {
+      "threshold": 0.15,
+      "net_profit": 26660.0,
+      "targeted_customers": 972
+    },
+    {
+      "threshold": 0.16,
+      "net_profit": 26880.0,
+      "targeted_customers": 952
+    },
+    {
+      "threshold": 0.17,
+      "net_profit": 27065.0,
+      "targeted_customers": 939
+    },
+    {
+      "threshold": 0.18,
+      "net_profit": 27035.0,
+      "targeted_customers": 929
+    },
+    {
+      "threshold": 0.19,
+      "net_profit": 27130.0,
+      "targeted_customers": 914
+    },
+    {
+      "threshold": 0.2,
+      "net_profit": 27060.0,
+      "targeted_customers": 900
+    },
+    {
+      "threshold": 0.21,
+      "net_profit": 27130.0,
+      "targeted_customers": 886
+    },
+    {
+      "threshold": 0.22,
+      "net_profit": 27365.0,
+      "targeted_customers": 871
+    },
+    {
+      "threshold": 0.23,
+      "net_profit": 27500.0,
+      "targeted_customers": 860
+    },
+    {
+      "threshold": 0.24,
+      "net_profit": 27610.0,
+      "targeted_customers": 850
+    },
+    {
+      "threshold": 0.25,
+      "net_profit": 27960.0,
+      "targeted_customers": 836
+    },
+    {
+      "threshold": 0.26,
+      "net_profit": 28235.0,
+      "targeted_customers": 825
+    },
+    {
+      "threshold": 0.27,
+      "net_profit": 28320.0,
+      "targeted_customers": 816
+    },
+    {
+      "threshold": 0.28,
+      "net_profit": 28365.0,
+      "targeted_customers": 803
+    },
+    {
+      "threshold": 0.29,
+      "net_profit": 28640.0,
+      "targeted_customers": 792
+    },
+    {
+      "threshold": 0.3,
+      "net_profit": 28700.0,
+      "targeted_customers": 784
+    },
+    {
+      "threshold": 0.31,
+      "net_profit": 28490.0,
+      "targeted_customers": 770
+    },
+    {
+      "threshold": 0.32,
+      "net_profit": 28395.0,
+      "targeted_customers": 757
+    },
+    {
+      "threshold": 0.33,
+      "net_profit": 28365.0,
+      "targeted_customers": 747
+    },
+    {
+      "threshold": 0.34,
+      "net_profit": 28335.0,
+      "targeted_customers": 737
+    },
+    {
+      "threshold": 0.35,
+      "net_profit": 28485.0,
+      "targeted_customers": 731
+    },
+    {
+      "threshold": 0.36,
+      "net_profit": 28455.0,
+      "targeted_customers": 721
+    },
+    {
+      "threshold": 0.37,
+      "net_profit": 28425.0,
+      "targeted_customers": 711
+    },
+    {
+      "threshold": 0.38,
+      "net_profit": 28180.0,
+      "targeted_customers": 704
+    },
+    {
+      "threshold": 0.39,
+      "net_profit": 28240.0,
+      "targeted_customers": 696
+    },
+    {
+      "threshold": 0.4,
+      "net_profit": 28300.0,
+      "targeted_customers": 688
+    },
+    {
+      "threshold": 0.41,
+      "net_profit": 28255.0,
+      "targeted_customers": 673
+    },
+    {
+      "threshold": 0.42,
+      "net_profit": 28250.0,
+      "targeted_customers": 662
+    },
+    {
+      "threshold": 0.43,
+      "net_profit": 28105.0,
+      "targeted_customers": 651
+    },
+    {
+      "threshold": 0.44,
+      "net_profit": 27835.0,
+      "targeted_customers": 645
+    },
+    {
+      "threshold": 0.45,
+      "net_profit": 27615.0,
+      "targeted_customers": 637
+    },
+    {
+      "threshold": 0.46,
+      "net_profit": 27535.0,
+      "targeted_customers": 629
+    },
+    {
+      "threshold": 0.47,
+      "net_profit": 27610.0,
+      "targeted_customers": 626
+    },
+    {
+      "threshold": 0.48,
+      "net_profit": 27555.0,
+      "targeted_customers": 617
+    },
+    {
+      "threshold": 0.49,
+      "net_profit": 27410.0,
+      "targeted_customers": 606
+    },
+    {
+      "threshold": 0.5,
+      "net_profit": 27140.0,
+      "targeted_customers": 600
+    },
+    {
+      "threshold": 0.51,
+      "net_profit": 26785.0,
+      "targeted_customers": 575
+    },
+    {
+      "threshold": 0.52,
+      "net_profit": 26690.0,
+      "targeted_customers": 562
+    },
+    {
+      "threshold": 0.53,
+      "net_profit": 26750.0,
+      "targeted_customers": 554
+    },
+    {
+      "threshold": 0.54,
+      "net_profit": 26755.0,
+      "targeted_customers": 537
+    },
+    {
+      "threshold": 0.55,
+      "net_profit": 26510.0,
+      "targeted_customers": 530
+    },
+    {
+      "threshold": 0.56,
+      "net_profit": 26515.0,
+      "targeted_customers": 513
+    },
+    {
+      "threshold": 0.57,
+      "net_profit": 26155.0,
+      "targeted_customers": 505
+    },
+    {
+      "threshold": 0.58,
+      "net_profit": 26290.0,
+      "targeted_customers": 494
+    },
+    {
+      "threshold": 0.59,
+      "net_profit": 26375.0,
+      "targeted_customers": 485
+    },
+    {
+      "threshold": 0.6,
+      "net_profit": 26105.0,
+      "targeted_customers": 479
+    },
+    {
+      "threshold": 0.61,
+      "net_profit": 25270.0,
+      "targeted_customers": 462
+    },
+    {
+      "threshold": 0.62,
+      "net_profit": 24770.0,
+      "targeted_customers": 454
+    },
+    {
+      "threshold": 0.63,
+      "net_profit": 23975.0,
+      "targeted_customers": 441
+    },
+    {
+      "threshold": 0.64,
+      "net_profit": 23445.0,
+      "targeted_customers": 423
+    },
+    {
+      "threshold": 0.65,
+      "net_profit": 23250.0,
+      "targeted_customers": 414
+    },
+    {
+      "threshold": 0.66,
+      "net_profit": 23120.0,
+      "targeted_customers": 408
+    },
+    {
+      "threshold": 0.67,
+      "net_profit": 23130.0,
+      "targeted_customers": 402
+    },
+    {
+      "threshold": 0.68,
+      "net_profit": 22905.0,
+      "targeted_customers": 383
+    },
+    {
+      "threshold": 0.69,
+      "net_profit": 22745.0,
+      "targeted_customers": 367
+    },
+    {
+      "threshold": 0.7,
+      "net_profit": 22240.0,
+      "targeted_customers": 348
+    },
+    {
+      "threshold": 0.71,
+      "net_profit": 21635.0,
+      "targeted_customers": 333
+    },
+    {
+      "threshold": 0.72,
+      "net_profit": 21070.0,
+      "targeted_customers": 322
+    },
+    {
+      "threshold": 0.73,
+      "net_profit": 20540.0,
+      "targeted_customers": 304
+    },
+    {
+      "threshold": 0.74,
+      "net_profit": 19860.0,
+      "targeted_customers": 292
+    },
+    {
+      "threshold": 0.75,
+      "net_profit": 19690.0,
+      "targeted_customers": 282
+    },
+    {
+      "threshold": 0.76,
+      "net_profit": 18945.0,
+      "targeted_customers": 267
+    },
+    {
+      "threshold": 0.77,
+      "net_profit": 18070.0,
+      "targeted_customers": 246
+    },
+    {
+      "threshold": 0.78,
+      "net_profit": 16675.0,
+      "targeted_customers": 229
+    },
+    {
+      "threshold": 0.79,
+      "net_profit": 16250.0,
+      "targeted_customers": 218
+    },
+    {
+      "threshold": 0.8,
+      "net_profit": 15365.0,
+      "targeted_customers": 203
+    },
+    {
+      "threshold": 0.81,
+      "net_profit": 14480.0,
+      "targeted_customers": 188
+    },
+    {
+      "threshold": 0.82,
+      "net_profit": 13060.0,
+      "targeted_customers": 172
+    },
+    {
+      "threshold": 0.83,
+      "net_profit": 12620.0,
+      "targeted_customers": 156
+    },
+    {
+      "threshold": 0.84,
+      "net_profit": 11850.0,
+      "targeted_customers": 142
+    },
+    {
+      "threshold": 0.85,
+      "net_profit": 10520.0,
+      "targeted_customers": 128
+    }
+  ],
+  "decile_lift": [
+    {
+      "decile": "D1",
+      "customers": 141,
+      "churners": 109,
+      "churn_rate": 0.773,
+      "cumulative_capture_pct": 29.1
+    },
+    {
+      "decile": "D2",
+      "customers": 141,
+      "churners": 82,
+      "churn_rate": 0.5816,
+      "cumulative_capture_pct": 51.1
+    },
+    {
+      "decile": "D3",
+      "customers": 141,
+      "churners": 52,
+      "churn_rate": 0.3688,
+      "cumulative_capture_pct": 65.0
+    },
+    {
+      "decile": "D4",
+      "customers": 141,
+      "churners": 48,
+      "churn_rate": 0.3404,
+      "cumulative_capture_pct": 77.8
+    },
+    {
+      "decile": "D5",
+      "customers": 141,
+      "churners": 37,
+      "churn_rate": 0.2624,
+      "cumulative_capture_pct": 87.7
+    },
+    {
+      "decile": "D6",
+      "customers": 140,
+      "churners": 21,
+      "churn_rate": 0.15,
+      "cumulative_capture_pct": 93.3
+    },
+    {
+      "decile": "D7",
+      "customers": 141,
+      "churners": 16,
+      "churn_rate": 0.1135,
+      "cumulative_capture_pct": 97.6
+    },
+    {
+      "decile": "D8",
+      "customers": 141,
+      "churners": 7,
+      "churn_rate": 0.0496,
+      "cumulative_capture_pct": 99.5
+    },
+    {
+      "decile": "D9",
+      "customers": 141,
+      "churners": 0,
+      "churn_rate": 0.0,
+      "cumulative_capture_pct": 99.5
+    },
+    {
+      "decile": "D10",
+      "customers": 141,
+      "churners": 2,
+      "churn_rate": 0.0142,
+      "cumulative_capture_pct": 100.0
+    }
+  ]
+}
